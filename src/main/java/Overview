@@ -1,0 +1,7 @@
+Create a ParserService which needs to parse with given filePath and documentType
+
+void parse(String filePath, String docuentType);
+
+Couple of possible document Type would be CSV, PDF, json, xml etc
+
+Keep the design scalable so that any new document type parser can be on boarded seamless with minimal refactoring
