@@ -1,6 +1,10 @@
 package parser;
 
-public class csvParser implements parserInterface{
+public class CsvParser implements parserInterface{
+
+    public CsvParser(String document){
+        parsing(document);
+    }
 
     public void parsing(String document){
         // Actual parsing happens here
